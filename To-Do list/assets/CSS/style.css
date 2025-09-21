@@ -1,0 +1,38 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+html{
+    text-decoration: none;
+    font-style: normal;
+}
+.maxw{
+    max-width: 1800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.container{
+    padding-left: 60px;
+    padding-right: 60px;
+}
+.intro{
+    background-color: cyan;
+    padding-top: 50px;
+    padding-bottom: 25px;
+}
+.intro>.maxw>h1{
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 50px;
+}
+.intro>.maxw>.input{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.btn{
+    margin-left: 10px;
+}
